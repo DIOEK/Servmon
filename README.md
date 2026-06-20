@@ -180,4 +180,24 @@ IfH3s4b0Utg0t0H1sH0me
 Gr4etN3w5w17hMySk1Pa5$
 ```
 
-Now we have a list of passwords and two usernames: Nathan and Nadine. Here we can try a brute force o SSH. For this
+Now we have a list of passwords and two usernames: Nathan and Nadine. As per the nmap report we have many open services to spray these passwords on. We have confirmation that we can login as Nadine/L1k3B1gBut7s@W0rk but we should try all protocols.
+<img width="1781" height="170" alt="image" src="https://github.com/user-attachments/assets/612151b9-3552-46e8-aa11-b36a746a875f" />
+
+Login via ssh and get shell:
+<img width="658" height="791" alt="image" src="https://github.com/user-attachments/assets/9a199e83-6dd3-4d0b-9789-34c903a35297" />
+
+Now if we go back to Program Files, we'll find the service referenced before: NSClient
+<img width="1083" height="568" alt="image" src="https://github.com/user-attachments/assets/b78761cb-d893-4d24-a2fd-cb1ae6f082dc" />
+
+Via some quick enumeration we can find the credentials for the software inside:
+<img width="1080" height="766" alt="image" src="https://github.com/user-attachments/assets/e271c2af-10c1-45cc-83e7-0d3c4d061925" />
+<img width="1431" height="231" alt="image" src="https://github.com/user-attachments/assets/ddd319e4-f007-40ad-9331-0ca7720737ea" />
+
+
+
+
+
+
+
+
+
